@@ -7,6 +7,6 @@
 本地部署：
 
 ```bash
-cargo install --version 0.4.36 mdbook
+cargo install mdbook --version "=0.5.4"
 mdbook serve --open
 ```
