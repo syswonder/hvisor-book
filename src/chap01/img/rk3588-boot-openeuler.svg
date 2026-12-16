@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560" role="img" aria-labelledby="title desc">
+  <title id="title">RK3588 启动耗时（openEuler 测试组）</title>
+  <desc id="desc">每种系统分别以裸机和 hvisor 单域方式启动。各段依次表示启动准备、加载镜像和系统启动，条形末尾标出总耗时，单位为秒。</desc>
+  <rect width="1100" height="560" fill="white"/>
+  <g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="22" fill="#24292e">
+    <rect x="380" y="17" width="30" height="17" fill="#b8d1e5"/>
+    <text x="420" y="34">启动准备</text>
+    <rect x="580" y="17" width="30" height="17" fill="#6395bd"/>
+    <text x="620" y="34">加载镜像</text>
+    <rect x="780" y="17" width="30" height="17" fill="#224e75"/>
+    <text x="820" y="34">系统启动</text>
+    <path d="M304 54V478" stroke="#dde2e6"/>
+    <text x="304" y="508" text-anchor="middle" fill="#3e464d" font-size="21">0</text>
+    <path d="M429 54V478" stroke="#dde2e6"/>
+    <text x="429" y="508" text-anchor="middle" fill="#3e464d" font-size="21">1</text>
+    <path d="M554 54V478" stroke="#dde2e6"/>
+    <text x="554" y="508" text-anchor="middle" fill="#3e464d" font-size="21">2</text>
+    <path d="M679 54V478" stroke="#dde2e6"/>
+    <text x="679" y="508" text-anchor="middle" fill="#3e464d" font-size="21">3</text>
+    <path d="M804 54V478" stroke="#dde2e6"/>
+    <text x="804" y="508" text-anchor="middle" fill="#3e464d" font-size="21">4</text>
+    <path d="M929 54V478" stroke="#dde2e6"/>
+    <text x="929" y="508" text-anchor="middle" fill="#3e464d" font-size="21">5</text>
+    <path d="M1054 54V478" stroke="#dde2e6"/>
+    <text x="1054" y="508" text-anchor="middle" fill="#3e464d" font-size="21">6</text>
+    <path d="M304 54V478H1054" stroke="#69727a" fill="none"/>
+    <text x="679" y="545" text-anchor="middle">启动耗时（秒）</text>
+    <g aria-label="openEuler，裸机，总耗时 4.803 秒">
+      <text x="14" y="111" font-weight="600">openEuler</text>
+      <text x="282" y="90" text-anchor="end">裸机</text>
+      <rect x="304" y="70" width="98.875" height="26" fill="#b8d1e5"><title>启动准备 0.791 秒</title></rect>
+      <rect x="402.875" y="70" width="250.875" height="26" fill="#6395bd"><title>加载镜像 2.007 秒</title></rect>
+      <rect x="653.750" y="70" width="250.625" height="26" fill="#224e75"><title>系统启动 2.005 秒</title></rect>
+      <text x="914.375" y="90" stroke="white" stroke-width="5" paint-order="stroke">4.803</text>
+    </g>
+    <g aria-label="openEuler，hvisor 单域，总耗时 4.968 秒">
+      <text x="282" y="132" text-anchor="end">hvisor 单域</text>
+      <rect x="304" y="112" width="98.875" height="26" fill="#b8d1e5"><title>启动准备 0.791 秒</title></rect>
+      <rect x="402.875" y="112" width="262.000" height="26" fill="#6395bd"><title>加载镜像 2.096 秒</title></rect>
+      <rect x="664.875" y="112" width="260.125" height="26" fill="#224e75"><title>系统启动 2.081 秒</title></rect>
+      <text x="935.000" y="132" stroke="white" stroke-width="5" paint-order="stroke">4.968</text>
+    </g>
+    <g aria-label="Zephyr，裸机，总耗时 1.380 秒">
+      <text x="14" y="219" font-weight="600">Zephyr</text>
+      <text x="282" y="198" text-anchor="end">裸机</text>
+      <rect x="304" y="178" width="98.500" height="26" fill="#b8d1e5"><title>启动准备 0.788 秒</title></rect>
+      <rect x="402.500" y="178" width="12.750" height="26" fill="#6395bd"><title>加载镜像 0.102 秒</title></rect>
+      <rect x="415.250" y="178" width="61.250" height="26" fill="#224e75"><title>系统启动 0.490 秒</title></rect>
+      <text x="486.500" y="198" stroke="white" stroke-width="5" paint-order="stroke">1.380</text>
+    </g>
+    <g aria-label="Zephyr，hvisor 单域，总耗时 1.481 秒">
+      <text x="282" y="240" text-anchor="end">hvisor 单域</text>
+      <rect x="304" y="220" width="97.875" height="26" fill="#b8d1e5"><title>启动准备 0.783 秒</title></rect>
+      <rect x="401.875" y="220" width="23.750" height="26" fill="#6395bd"><title>加载镜像 0.190 秒</title></rect>
+      <rect x="425.625" y="220" width="63.500" height="26" fill="#224e75"><title>系统启动 0.508 秒</title></rect>
+      <text x="499.125" y="240" stroke="white" stroke-width="5" paint-order="stroke">1.481</text>
+    </g>
+    <g aria-label="NuttX，裸机，总耗时 1.383 秒">
+      <text x="14" y="327" font-weight="600">NuttX</text>
+      <text x="282" y="306" text-anchor="end">裸机</text>
+      <rect x="304" y="286" width="99.500" height="26" fill="#b8d1e5"><title>启动准备 0.796 秒</title></rect>
+      <rect x="403.500" y="286" width="13.125" height="26" fill="#6395bd"><title>加载镜像 0.105 秒</title></rect>
+      <rect x="416.625" y="286" width="60.250" height="26" fill="#224e75"><title>系统启动 0.482 秒</title></rect>
+      <text x="486.875" y="306" stroke="white" stroke-width="5" paint-order="stroke">1.383</text>
+    </g>
+    <g aria-label="NuttX，hvisor 单域，总耗时 1.710 秒">
+      <text x="282" y="348" text-anchor="end">hvisor 单域</text>
+      <rect x="304" y="328" width="98.125" height="26" fill="#b8d1e5"><title>启动准备 0.785 秒</title></rect>
+      <rect x="402.125" y="328" width="35.000" height="26" fill="#6395bd"><title>加载镜像 0.280 秒</title></rect>
+      <rect x="437.125" y="328" width="80.625" height="26" fill="#224e75"><title>系统启动 0.645 秒</title></rect>
+      <text x="527.750" y="348" stroke="white" stroke-width="5" paint-order="stroke">1.710</text>
+    </g>
+    <g aria-label="FreeRTOS，裸机，总耗时 1.388 秒">
+      <text x="14" y="435" font-weight="600">FreeRTOS</text>
+      <text x="282" y="414" text-anchor="end">裸机</text>
+      <rect x="304" y="394" width="97.750" height="26" fill="#b8d1e5"><title>启动准备 0.782 秒</title></rect>
+      <rect x="401.750" y="394" width="14.000" height="26" fill="#6395bd"><title>加载镜像 0.112 秒</title></rect>
+      <rect x="415.750" y="394" width="61.750" height="26" fill="#224e75"><title>系统启动 0.494 秒</title></rect>
+      <text x="487.500" y="414" stroke="white" stroke-width="5" paint-order="stroke">1.388</text>
+    </g>
+    <g aria-label="FreeRTOS，hvisor 单域，总耗时 1.472 秒">
+      <text x="282" y="456" text-anchor="end">hvisor 单域</text>
+      <rect x="304" y="436" width="97.625" height="26" fill="#b8d1e5"><title>启动准备 0.781 秒</title></rect>
+      <rect x="401.625" y="436" width="23.375" height="26" fill="#6395bd"><title>加载镜像 0.187 秒</title></rect>
+      <rect x="425.000" y="436" width="63.000" height="26" fill="#224e75"><title>系统启动 0.504 秒</title></rect>
+      <text x="498.000" y="456" stroke="white" stroke-width="5" paint-order="stroke">1.472</text>
+    </g>
+  </g>
+</svg>
