@@ -12,6 +12,8 @@
 
 - [hvisor 硬件适配](./chap01/PlatformDev.md)
 
+- [hvisor 性能测试](./chap01/Performance.md)
+
 # hvisor 快速上手指南
 
 - [Qemu AArch64 快速上手](./chap02/QemuAArch64.md)
